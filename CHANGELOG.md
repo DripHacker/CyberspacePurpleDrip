@@ -13,6 +13,24 @@ entries below track only those fork changes.
 - Original work: <https://github.com/zzAIMoo/space-purple-theme>
 - Author's GitHub: <https://github.com/zzAIMoo>
 
+## [Fork] - 2026-12-29
+
+### Changed
+- **Dark theme:** the integrated terminal now uses the theme's own palette, taken from
+  the Obsidian version, instead of VS Code's default terminal colors. This covers the
+  text, cursor, selection and every ANSI color except black.
+
+## [Fork] - 2026-08-03
+
+### Changed
+- **Dark theme:** richer, more saturated purples. The editor, title bar (active and
+  inactive), activity bar, tabs and status bar are now `#4b006c` (the editor and active
+  title bar were `#3b205a`).
+- **Dark theme:** the sidebar and panels are now `#520075`.
+- **Dark theme:** buttons and the selected file now share `#7f00b8`.
+- **Dark theme:** scrollbars, badges and folding arrows are now `#9900de`.
+- **Dark theme:** syntax colors are more vivid to match.
+
 ## [Fork] - 2026-06-01
 
 ### Changed
